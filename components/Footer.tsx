@@ -7,7 +7,7 @@ const Footer = () => {
       <hr className="w-full h-0.5 mx-auto mt-8 bg-neutral-200 border-0"></hr>
       <div className="space-y-5">
         <div className="flex flex-row items-center justify-center space-x-1 mb-5">
-          Made by Rahma Mahdi ©2025
+          Built with Next.js by Rahma Mahdi ©2025
         </div>
       </div>
     </footer>
