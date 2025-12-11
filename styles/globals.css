@@ -5,5 +5,16 @@
 /* Hide scrollbar for Chrome, Safari, Opera */
 ::-webkit-scrollbar {
     display: none;
-  }
-  
+}
+
+/* Simple dot pattern - apply only where needed */
+.dot-pattern {
+    background-image: radial-gradient(circle, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+}
+
+/* Subtle dot pattern for hero sections */
+.dot-pattern-hero {
+    background-image: radial-gradient(circle, rgba(249, 115, 22, 0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+}
